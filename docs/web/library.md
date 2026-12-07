@@ -11,7 +11,16 @@ Libraries are useful in various scenarios where you want to hide the assembly co
 
 
 ## How to create a library
-In the Editor view, go to _Library_ → _Save as Library..._.
+To save routines as a library, first check the following two items:
+* You must comment out (or delete) any _main:_ routine, since the main routine is not part of a library.
+* You must add the _.globl_ directive followed by the list of tags that will be visible outside the library.
+
+![Arduino library functions](img/lib/lib_prepare.png){ width="300" loading=lazy }
+/// caption
+Library: check main and .globl
+///
+
+Then, in the Editor view, go to _Library_ → _Save as Library..._.
 
 ![Arduino library functions](img/lib/lib_create.png){ width="300" loading=lazy }
 /// caption
