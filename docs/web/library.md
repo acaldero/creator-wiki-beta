@@ -9,15 +9,17 @@ This file, containing the binary code of several assembly routines, represents a
 This library can be loaded into CREATOR during a subsequent work session, allowing you to call the assembly routines without needing to have the assembly code itself.
 Libraries are useful in various scenarios where you want to hide the assembly code of a base module—for example, to conceal the complexity of a function that needs to be used but whose internal workings do not need to be understood.
 
+As an example of how useful libraries can be, the [**Arduino module**](arduino.md) is itself a library.
+
 
 ## How to create a library
 To save routines as a library, first check the following two items:
-* You must comment out (or delete) any _main:_ routine, since the main routine is not part of a library.
-* You must add the _.globl_ directive followed by the list of tags that will be visible outside the library.
+ (1) You must comment out (or delete) any _main:_ routine, since the main routine is not part of a library.
+ (2) You must add the _.globl_ directive followed by the list of tags that will be visible outside the library.
 
 ![Arduino library functions](img/lib/lib_prepare.png){ width="300" loading=lazy }
 /// caption
-Library: check main and .globl
+Library: checking _main_ and _.globl_
 ///
 
 Then, in the Editor view, go to _Library_ → _Save as Library..._.
@@ -27,7 +29,7 @@ Then, in the Editor view, go to _Library_ → _Save as Library..._.
 Library menu: save as library option.
 ///
 
-In the save dialogbox, fill the file name, and click in _Save to File_:
+In the save dialogbox, fill the file name, the descriptions, and click in _Save to File_ button:
 
 ![Arduino library functions](img/lib/lib_saveas.png){ width="300" loading=lazy }
 /// caption
@@ -67,8 +69,6 @@ Library menu: loaded functions.
 ///
 
 You can use the subroutines loaded into the library as if they were part of the assembly code you wrote.
-
-As an example of how useful libraries can be, the [**Arduino module**](arduino.md) is a library.
 
 
 ## How to remove a loaded library
