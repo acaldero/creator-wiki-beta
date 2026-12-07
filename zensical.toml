@@ -17,6 +17,7 @@ nav = [
     "web/editor-features.md",
     "web/assemblers.md",
     "web/execution.md",
+    "web/library.md",
     "web/gateway.md",
     "web/remote-lab.md",
     "web/arduino.md",
@@ -98,6 +99,8 @@ features = [
   "navigation.footer",
   "navigation.top",
   "navigation.tabs",
+  "navigation.sections",
+  "navigation.path",
 ]
 
 [project.theme.icon]
