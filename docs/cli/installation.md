@@ -32,7 +32,7 @@ Alternatively, you can build the CREATOR CLI locally.
 
 1. Clone the CREATOR repository:
     ```bash
-    git clone https://github.com/creatorsim-development/creator-beta.git --recurse-submodules --depth=1 && cd creator-beta
+    git clone https://github.com/creatorsim/creator.git --recurse-submodules --depth=1 && cd creator-beta
     ```
 
 2. Install dependencies:
