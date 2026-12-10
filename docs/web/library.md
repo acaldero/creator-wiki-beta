@@ -15,7 +15,7 @@ As an example of how useful libraries can be, the [**Arduino module**](arduino.m
 ## How to create a library
 To save routines as a library, first check the following two items:
  (1) You must comment out (or delete) any _main:_ routine, since the main routine is not part of a library.
- (2) You must add the _.globl_ directive followed by the list of tags that will be visible outside the library.
+ (2) You must add the _.globl_ directive (for RISC-V and MIPS) followed by the list of tags that will be visible outside the library.
 
 ![Arduino library functions](img/lib/lib_prepare.png){ width="400" loading=lazy }
 /// caption
